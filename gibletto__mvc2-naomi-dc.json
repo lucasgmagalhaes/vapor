@@ -1,0 +1,39 @@
+{
+  "repo": "gibletto/mvc2-naomi-dc",
+  "url": "https://github.com/gibletto/mvc2-naomi-dc",
+  "description": "100% Byte Matching Decompilation and ports of NAOMI Game Marvel Vs. Capcom 2",
+  "stars": 111,
+  "pushed_at": "2026-12-05T13:14:22Z",
+  "default_branch": "main",
+  "commit_checked": "8cc0628b54d34532e61e944f335dcf237afe2482",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-05T17:14:04.041Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

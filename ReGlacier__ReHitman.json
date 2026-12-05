@@ -1,0 +1,39 @@
+{
+  "repo": "ReGlacier/ReHitman",
+  "url": "https://github.com/ReGlacier/ReHitman",
+  "description": "Hitman Gen 1 Reverse Engineering Project",
+  "stars": 75,
+  "pushed_at": "2026-12-02T10:11:17Z",
+  "default_branch": "main",
+  "commit_checked": "4e073277fa1900af5d28518905edadf1c78fd6d7",
+  "license": {
+    "spdx": null,
+    "file": null
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-04T13:53:14.802Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

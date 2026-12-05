@@ -1,0 +1,45 @@
+{
+  "repo": "Vnnc1/MK8-online",
+  "url": "https://github.com/Vnnc1/MK8-online",
+  "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
+  "stars": 348,
+  "pushed_at": "2026-12-05T16:41:25Z",
+  "default_branch": "master",
+  "commit_checked": "9e252c4f013ec4d8f9a59ba09c2693599952c599",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "apps/launcher/web/app.js",
+      "apps/launcher/web/en.json",
+      "apps/launcher/web/es.json",
+      "apps/launcher/web/fonts/orbitron.ttf",
+      "apps/launcher/web/fsr.css"
+    ],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-05T17:14:02.933Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

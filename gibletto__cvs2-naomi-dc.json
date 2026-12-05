@@ -1,0 +1,39 @@
+{
+  "repo": "gibletto/cvs2-naomi-dc",
+  "url": "https://github.com/gibletto/cvs2-naomi-dc",
+  "description": "100% Byte Matching Decompilation and ports of NAOMI Game Capcom Vs. SNK 2",
+  "stars": 69,
+  "pushed_at": "2026-12-05T13:04:29Z",
+  "default_branch": "main",
+  "commit_checked": "49619e7f12ccffe0dc2c632077ef5becc9ca82d1",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-05T17:14:04.041Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

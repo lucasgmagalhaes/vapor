@@ -1,0 +1,39 @@
+{
+  "repo": "Lucas-blip-png/dkb-pc-recomp",
+  "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
+  "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.7 out; next, 0.6.0: handhelds (Steam Deck, ROG Ally, Legion Go, MSI Claw), a mod manager with Switch-format mods and code patches, and debugging tools. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+  "stars": 1604,
+  "pushed_at": "2026-12-05T15:02:25Z",
+  "default_branch": "bananza",
+  "commit_checked": "a886d236690c3e4960e8db6beb1f1bd1a90ef07a",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-05T17:14:00.819Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

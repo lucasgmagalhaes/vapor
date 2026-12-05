@@ -1,0 +1,44 @@
+{
+  "repo": "obaidr1/hercules-recompiled",
+  "url": "https://github.com/obaidr1/hercules-recompiled",
+  "description": "Native PC port of the 1997 PlayStation game Disney's Hercules (SCES-00893) plus its decompilation. No game data included.",
+  "stars": 132,
+  "pushed_at": "2026-12-01T23:40:30Z",
+  "default_branch": "main",
+  "commit_checked": "dcc9d064ba9f5670269d779003226f13726c21b5",
+  "license": {
+    "spdx": null,
+    "file": null
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "port/launcher/web/i18n.js",
+      "port/launcher/web/index.html",
+      "port/launcher/web/launcher.css",
+      "port/launcher/web/launcher.js"
+    ],
+    "openAssets": true,
+    "byo": true,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-04T13:53:14.301Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

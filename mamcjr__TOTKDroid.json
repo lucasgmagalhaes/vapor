@@ -1,0 +1,45 @@
+{
+  "repo": "mamcjr/TOTKDroid",
+  "url": "https://github.com/mamcjr/TOTKDroid",
+  "description": "TOTKDroid (formerly TOTKRecompAndroid): The Legend of Zelda: Tears of the Kingdom (Switch 1.4.3) running natively on Android - no game files included",
+  "stars": 403,
+  "pushed_at": "2026-12-04T20:47:39Z",
+  "default_branch": "main",
+  "commit_checked": "727915858666f3381a2cc244c5b077a0de4b86e9",
+  "license": {
+    "spdx": "NOASSERTION",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "third_party/imgui/examples/example_glfw_opengl3/Makefile.emscripten",
+      "third_party/imgui/examples/example_glfw_wgpu/Makefile.emscripten",
+      "third_party/imgui/examples/example_sdl2_opengl3/Makefile.emscripten",
+      "third_party/imgui/examples/example_sdl3_opengl3/Makefile.emscripten",
+      "third_party/imgui/examples/libs/emscripten/emscripten_mainloop_stub.h"
+    ],
+    "openAssets": true,
+    "byo": false,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-04T23:16:31.703Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

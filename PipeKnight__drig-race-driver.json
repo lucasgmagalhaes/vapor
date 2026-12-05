@@ -1,0 +1,41 @@
+{
+  "repo": "PipeKnight/drig-race-driver",
+  "url": "https://github.com/PipeKnight/drig-race-driver",
+  "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
+  "stars": 43,
+  "pushed_at": "2026-12-05T07:59:57Z",
+  "default_branch": "main",
+  "commit_checked": "7d136df8a5881451a5a630ab54eb88326e4efb7f",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "third_party/wgpu-hal/src/gles/emscripten.rs"
+    ],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-05T17:14:05.249Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}
