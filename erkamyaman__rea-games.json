@@ -1,0 +1,45 @@
+{
+  "repo": "erkamyaman/rea-games",
+  "url": "https://github.com/erkamyaman/rea-games",
+  "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+  "stars": 800,
+  "pushed_at": "2026-12-11T22:45:51Z",
+  "default_branch": "main",
+  "commit_checked": "453791ecca797b0ccba82e2e3e4e6fe56682e84b",
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "games/2048/ports/web/favicon.png",
+      "games/2048/ports/web/game2048.mjs",
+      "games/2048/ports/web/index.html",
+      "games/2048/ports/web/run.mjs",
+      "games/blocks/ports/web/blocks.mjs"
+    ],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-12T05:52:51.367Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

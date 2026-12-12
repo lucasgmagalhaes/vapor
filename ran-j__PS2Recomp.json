@@ -1,0 +1,39 @@
+{
+  "repo": "ran-j/PS2Recomp",
+  "url": "https://github.com/ran-j/PS2Recomp",
+  "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
+  "stars": 3972,
+  "pushed_at": "2026-12-11T04:37:51Z",
+  "default_branch": "main",
+  "commit_checked": "a25c97a4284aab547cbf6f50758238c8cf4ac827",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-11T10:15:38.188Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

@@ -1,0 +1,39 @@
+{
+  "repo": "Xeeynamo/sotn-decomp",
+  "url": "https://github.com/Xeeynamo/sotn-decomp",
+  "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
+  "stars": 1263,
+  "pushed_at": "2026-12-07T23:20:13Z",
+  "default_branch": "master",
+  "commit_checked": "3eecb76a24385fafe7915656115cb886a65add28",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-08T10:56:06.928Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

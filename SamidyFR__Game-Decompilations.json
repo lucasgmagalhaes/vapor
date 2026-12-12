@@ -1,0 +1,39 @@
+{
+  "repo": "SamidyFR/Game-Decompilations",
+  "url": "https://github.com/SamidyFR/Game-Decompilations",
+  "description": "List of Game Decompilations i could gather from around the internet.",
+  "stars": 897,
+  "pushed_at": "2026-12-02T14:27:05Z",
+  "default_branch": "main",
+  "commit_checked": "724854cfe2a143442b0f7fb3af8ffe0bf1f97d18",
+  "license": {
+    "spdx": null,
+    "file": null
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-04T13:53:14.386Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

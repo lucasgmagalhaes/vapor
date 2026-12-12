@@ -1,0 +1,39 @@
+{
+  "repo": "gustavocanepa/gt4-decomp",
+  "url": "https://github.com/gustavocanepa/gt4-decomp",
+  "description": "Matching decompilation of the Gran Turismo 4 (PS2) engine, AI-assisted. No game data included.",
+  "stars": 147,
+  "pushed_at": "2026-12-12T02:44:22Z",
+  "default_branch": "master",
+  "commit_checked": "3bd81c0e38392fd3daa142ecc4142b22ab076633",
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-12T05:52:54.590Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

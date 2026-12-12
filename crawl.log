@@ -1,0 +1,99 @@
+2026-12-12T05:52:44.036Z [crawler:start] max_new=30 min_stars=30 concurrency=4 asset_audit=true out=crawl-output
+2026-12-12T05:52:44.799Z [crawler:search] topic:decompilation topic:game: returned=15 eligible=14 new=14 duration=0.8s
+2026-12-12T05:52:45.622Z [crawler:search] topic:reverse-engineering topic:game: returned=30 eligible=23 new=21 duration=0.8s
+2026-12-12T05:52:46.094Z [crawler:search] topic:recompilation topic:game: returned=18 eligible=17 new=13 duration=0.5s
+2026-12-12T05:52:46.808Z [crawler:search] topic:static-recompilation: returned=30 eligible=28 new=28 duration=0.7s
+2026-12-12T05:52:47.042Z [crawler:search] topic:game-recompilation: returned=1 eligible=1 new=1 duration=0.2s
+2026-12-12T05:52:47.727Z [crawler:search] decompilation game in:description: returned=30 eligible=27 new=27 duration=0.7s
+2026-12-12T05:52:48.316Z [crawler:search] topic:pc-port topic:ps4: returned=22 eligible=21 new=21 duration=0.6s
+2026-12-12T05:52:49.130Z [crawler:search] running natively in:description: returned=30 eligible=15 new=15 duration=0.8s
+2026-12-12T05:52:49.751Z [crawler:seed] loaded=5/5 unique_total=140
+2026-12-12T05:52:49.756Z [crawler:queue] discovered=140 unchanged=111 selected=29 deferred=0
+2026-12-12T05:52:49.757Z [crawler:inspect] kirklandsig/halo2-decompiled started
+2026-12-12T05:52:49.757Z [crawler:inspect] seedds/nxnative started
+2026-12-12T05:52:49.757Z [crawler:inspect] valentderah/totk-pc-recomp started
+2026-12-12T05:52:49.757Z [crawler:inspect] Dittobyte/Recompia started
+2026-12-12T05:52:50.407Z [crawler:inspect] valentderah/totk-pc-recomp classified=distribution-unverified kind=native-port distribution=unverified (0.7s)
+2026-12-12T05:52:50.408Z [crawler:result] valentderah/totk-pc-recomp status=distribution-unverified license=MIT evidence=repository has no supported store link or reviewed publisher release evidence duration=0.7s
+2026-12-12T05:52:50.408Z [crawler:inspect] sostenesfreitas/ocarina-recomp started
+2026-12-12T05:52:50.558Z [crawler:inspect] Dittobyte/Recompia classified=distribution-unverified kind=native-port distribution=unverified (0.8s)
+2026-12-12T05:52:50.558Z [crawler:inspect] seedds/nxnative classified=distribution-unverified kind=native-port distribution=unverified (0.8s)
+2026-12-12T05:52:50.559Z [crawler:result] Dittobyte/Recompia status=distribution-unverified license=GPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.8s
+2026-12-12T05:52:50.559Z [crawler:inspect] OverkillLabs3/driveclub-recomp started
+2026-12-12T05:52:50.559Z [crawler:inspect] kirklandsig/halo2-decompiled classified=external-only kind=decompilation distribution=verified (0.8s)
+2026-12-12T05:52:50.559Z [crawler:result] seedds/nxnative status=distribution-unverified license=MIT evidence=repository has no supported store link or reviewed publisher release evidence duration=0.8s
+2026-12-12T05:52:50.559Z [crawler:inspect] erkamyaman/rea-games started
+2026-12-12T05:52:50.564Z [crawler:result] kirklandsig/halo2-decompiled status=external-only license=GPL-3.0 evidence=xbox: Halo 2 duration=0.8s
+2026-12-12T05:52:50.564Z [crawler:inspect] chrissotraidis/kartpad started
+2026-12-12T05:52:51.128Z [crawler:inspect] sostenesfreitas/ocarina-recomp classified=distribution-unverified kind=native-port distribution=unverified (0.7s)
+2026-12-12T05:52:51.129Z [crawler:result] sostenesfreitas/ocarina-recomp status=distribution-unverified license=GPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.7s
+2026-12-12T05:52:51.129Z [crawler:inspect] chrissotraidis/bluewake started
+2026-12-12T05:52:51.312Z [crawler:inspect] OverkillLabs3/driveclub-recomp classified=distribution-unverified kind=native-port distribution=unverified (0.8s)
+2026-12-12T05:52:51.312Z [crawler:result] OverkillLabs3/driveclub-recomp status=distribution-unverified license=GPL-2.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.8s
+2026-12-12T05:52:51.312Z [crawler:inspect] yozander2009-stack/Metroid-Dread-Recomp started
+2026-12-12T05:52:51.371Z [crawler:inspect] erkamyaman/rea-games classified=distribution-unverified kind=decompilation distribution=unverified (0.8s)
+2026-12-12T05:52:51.371Z [crawler:result] erkamyaman/rea-games status=distribution-unverified license=MIT evidence=repository has no supported store link or reviewed publisher release evidence duration=0.8s
+2026-12-12T05:52:51.371Z [crawler:inspect] gamboozino/ngbrecomp started
+2026-12-12T05:52:51.522Z [crawler:inspect] chrissotraidis/kartpad classified=distribution-unverified kind=decompilation distribution=unverified (1.0s)
+2026-12-12T05:52:51.522Z [crawler:result] chrissotraidis/kartpad status=distribution-unverified license=GPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=1.0s
+2026-12-12T05:52:51.522Z [crawler:inspect] gamboozino/ng2recomp started
+2026-12-12T05:52:51.952Z [crawler:inspect] chrissotraidis/bluewake classified=distribution-unverified kind=decompilation distribution=unverified (0.8s)
+2026-12-12T05:52:51.953Z [crawler:result] chrissotraidis/bluewake status=distribution-unverified license=GPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.8s
+2026-12-12T05:52:51.953Z [crawler:inspect] paulneja/Linux-on-esp32-S3 started
+2026-12-12T05:52:52.019Z [crawler:inspect] yozander2009-stack/Metroid-Dread-Recomp classified=distribution-unverified kind=decompilation distribution=unverified (0.7s)
+2026-12-12T05:52:52.020Z [crawler:result] yozander2009-stack/Metroid-Dread-Recomp status=distribution-unverified license=Apache-2.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.7s
+2026-12-12T05:52:52.020Z [crawler:inspect] PaulCombal/mw2-recompiled started
+2026-12-12T05:52:52.257Z [crawler:inspect] gamboozino/ngbrecomp classified=distribution-unverified kind=decompilation distribution=unverified (0.9s)
+2026-12-12T05:52:52.257Z [crawler:result] gamboozino/ngbrecomp status=distribution-unverified license=GPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.9s
+2026-12-12T05:52:52.258Z [crawler:inspect] gibletto/mvc2-naomi-dc started
+2026-12-12T05:52:52.260Z [crawler:inspect] gamboozino/ng2recomp classified=distribution-unverified kind=decompilation distribution=unverified (0.7s)
+2026-12-12T05:52:52.260Z [crawler:result] gamboozino/ng2recomp status=distribution-unverified license=GPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.7s
+2026-12-12T05:52:52.260Z [crawler:inspect] gibletto/cvs2-naomi-dc started
+2026-12-12T05:52:52.725Z [crawler:inspect] PaulCombal/mw2-recompiled classified=distribution-unverified kind=decompilation distribution=unverified (0.7s)
+2026-12-12T05:52:52.726Z [crawler:inspect] paulneja/Linux-on-esp32-S3 classified=distribution-unverified kind=native-port distribution=unverified (0.8s)
+2026-12-12T05:52:52.727Z [crawler:result] PaulCombal/mw2-recompiled status=distribution-unverified license=GPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.7s
+2026-12-12T05:52:52.727Z [crawler:inspect] saulob/tmnt-turtles-in-time-reshelled-recompiled started
+2026-12-12T05:52:52.727Z [crawler:result] paulneja/Linux-on-esp32-S3 status=distribution-unverified license=GPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.8s
+2026-12-12T05:52:52.727Z [crawler:inspect] tmcleroy/cps2recomp started
+2026-12-12T05:52:52.981Z [crawler:inspect] gibletto/cvs2-naomi-dc classified=distribution-unverified kind=decompilation distribution=unverified (0.7s)
+2026-12-12T05:52:52.981Z [crawler:result] gibletto/cvs2-naomi-dc status=distribution-unverified license=AGPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.7s
+2026-12-12T05:52:52.981Z [crawler:inspect] Yharnam-Hunters/Paleblood started
+2026-12-12T05:52:53.355Z [crawler:inspect] gibletto/mvc2-naomi-dc classified=distribution-unverified kind=decompilation distribution=unverified (1.1s)
+2026-12-12T05:52:53.356Z [crawler:result] gibletto/mvc2-naomi-dc status=distribution-unverified license=AGPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=1.1s
+2026-12-12T05:52:53.356Z [crawler:inspect] gustavocanepa/gt4-decomp started
+2026-12-12T05:52:53.397Z [crawler:inspect] saulob/tmnt-turtles-in-time-reshelled-recompiled classified=distribution-unverified kind=native-port distribution=unverified (0.7s)
+2026-12-12T05:52:53.398Z [crawler:result] saulob/tmnt-turtles-in-time-reshelled-recompiled status=distribution-unverified license=GPL-2.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.7s
+2026-12-12T05:52:53.398Z [crawler:inspect] jaenster/redivivus started
+2026-12-12T05:52:53.624Z [crawler:inspect] tmcleroy/cps2recomp classified=distribution-unverified kind=decompilation distribution=unverified (0.9s)
+2026-12-12T05:52:53.625Z [crawler:result] tmcleroy/cps2recomp status=distribution-unverified license=GPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.9s
+2026-12-12T05:52:53.625Z [crawler:inspect] doyaGu/Ballanced started
+2026-12-12T05:52:53.770Z [crawler:inspect] Yharnam-Hunters/Paleblood classified=distribution-unverified kind=decompilation distribution=unverified (0.8s)
+2026-12-12T05:52:53.771Z [crawler:result] Yharnam-Hunters/Paleblood status=distribution-unverified license=GPL-2.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.8s
+2026-12-12T05:52:53.771Z [crawler:inspect] PipeKnight/drig-race-driver started
+2026-12-12T05:52:54.226Z [crawler:inspect] jaenster/redivivus classified=distribution-unverified kind=decompilation distribution=unverified (0.8s)
+2026-12-12T05:52:54.226Z [crawler:result] jaenster/redivivus status=distribution-unverified license=MIT evidence=repository has no supported store link or reviewed publisher release evidence duration=0.8s
+2026-12-12T05:52:54.226Z [crawler:inspect] HayatoG/iss_pc started
+2026-12-12T05:52:54.393Z [crawler:inspect] doyaGu/Ballanced classified=distribution-unverified kind=decompilation distribution=unverified (0.8s)
+2026-12-12T05:52:54.393Z [crawler:result] doyaGu/Ballanced status=distribution-unverified license=MIT evidence=repository has no supported store link or reviewed publisher release evidence duration=0.8s
+2026-12-12T05:52:54.393Z [crawler:inspect] JonathanDC64/Soulbrandt started
+2026-12-12T05:52:54.464Z [crawler:inspect] PipeKnight/drig-race-driver classified=distribution-unverified kind=decompilation distribution=unverified (0.7s)
+2026-12-12T05:52:54.465Z [crawler:result] PipeKnight/drig-race-driver status=distribution-unverified license=GPL-3.0 evidence=repository has no supported store link or reviewed publisher release evidence duration=0.7s
+2026-12-12T05:52:54.465Z [crawler:inspect] mamcjr/TOTKDroid started
+2026-12-12T05:52:54.593Z [crawler:inspect] gustavocanepa/gt4-decomp classified=distribution-unverified kind=decompilation distribution=unverified (1.2s)
+2026-12-12T05:52:54.594Z [crawler:result] gustavocanepa/gt4-decomp status=distribution-unverified license=MIT evidence=repository has no supported store link or reviewed publisher release evidence duration=1.2s
+2026-12-12T05:52:54.594Z [crawler:inspect] PramAnanta/Atlas-Override started
+2026-12-12T05:52:54.745Z [crawler:inspect] HayatoG/iss_pc classified=distribution-unverified kind=native-port distribution=unverified (0.5s)
+2026-12-12T05:52:54.746Z [crawler:result] HayatoG/iss_pc status=distribution-unverified license=none evidence=repository has no supported store link or reviewed publisher release evidence duration=0.5s
+2026-12-12T05:52:54.747Z [crawler:inspect] smartblade/BldMystery started
+2026-12-12T05:52:55.098Z [crawler:inspect] PramAnanta/Atlas-Override classified=distribution-unverified kind=decompilation distribution=unverified (0.5s)
+2026-12-12T05:52:55.100Z [crawler:result] PramAnanta/Atlas-Override status=distribution-unverified license=none evidence=repository has no supported store link or reviewed publisher release evidence duration=0.5s
+2026-12-12T05:52:55.100Z [crawler:inspect] lapothecary/bloodborne-pc-vulkan started
+2026-12-12T05:52:55.139Z [crawler:inspect] mamcjr/TOTKDroid classified=distribution-unverified kind=native-port distribution=unverified (0.7s)
+2026-12-12T05:52:55.139Z [crawler:result] mamcjr/TOTKDroid status=distribution-unverified license=NOASSERTION evidence=repository has no supported store link or reviewed publisher release evidence duration=0.7s
+2026-12-12T05:52:55.159Z [crawler:inspect] JonathanDC64/Soulbrandt classified=distribution-unverified kind=native-port distribution=unverified (0.8s)
+2026-12-12T05:52:55.160Z [crawler:result] JonathanDC64/Soulbrandt status=distribution-unverified license=NOASSERTION evidence=repository has no supported store link or reviewed publisher release evidence duration=0.8s
+2026-12-12T05:52:55.275Z [crawler:inspect] smartblade/BldMystery classified=distribution-unverified kind=decompilation distribution=unverified (0.5s)
+2026-12-12T05:52:55.275Z [crawler:result] smartblade/BldMystery status=distribution-unverified license=none evidence=repository has no supported store link or reviewed publisher release evidence duration=0.5s
+2026-12-12T05:52:55.771Z [crawler:inspect] lapothecary/bloodborne-pc-vulkan classified=distribution-unverified kind=decompilation distribution=unverified (0.7s)
+2026-12-12T05:52:55.771Z [crawler:result] lapothecary/bloodborne-pc-vulkan status=distribution-unverified license=NOASSERTION evidence=repository has no supported store link or reviewed publisher release evidence duration=0.7s
+2026-12-12T05:52:55.792Z [crawler:done] inspected=29 outcomes={"distribution-unverified":28,"external-only":1} candidates=6 review=199 duration=11.8s

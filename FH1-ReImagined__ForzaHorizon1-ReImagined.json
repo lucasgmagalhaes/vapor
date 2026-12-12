@@ -1,0 +1,39 @@
+{
+  "repo": "FH1-ReImagined/ForzaHorizon1-ReImagined",
+  "url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined",
+  "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
+  "stars": 577,
+  "pushed_at": "2026-12-11T05:57:07Z",
+  "default_branch": "main",
+  "commit_checked": "6dffcbcc98dd6f95d1c3d2a2ddb7ccf76a7acca0",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-11T10:15:39.328Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}
