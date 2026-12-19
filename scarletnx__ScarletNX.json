@@ -1,0 +1,39 @@
+{
+  "repo": "scarletnx/ScarletNX",
+  "url": "https://github.com/scarletnx/ScarletNX",
+  "description": "Static ARM64 to x86 recompiler (GPLv3)",
+  "stars": 421,
+  "pushed_at": "2026-12-18T17:40:41Z",
+  "default_branch": "main",
+  "commit_checked": "b0ddc5dee5042c6930116f1b441c596b826dd851",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-18T20:31:58.592Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

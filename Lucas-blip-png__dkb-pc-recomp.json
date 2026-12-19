@@ -1,0 +1,39 @@
+{
+  "repo": "Lucas-blip-png/dkb-pc-recomp",
+  "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
+  "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+  "stars": 1778,
+  "pushed_at": "2026-12-17T21:19:23Z",
+  "default_branch": "bananza",
+  "commit_checked": "a86b975f73fa3cbee8b836a7e2ba785544baa0a5",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-18T05:24:03.870Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

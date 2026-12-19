@@ -1,0 +1,43 @@
+{
+  "repo": "joetsoi/OpenMoonstone",
+  "url": "https://github.com/joetsoi/OpenMoonstone",
+  "description": "Open source reimplementation of Moonstone: A Hard Day's Knight",
+  "stars": 76,
+  "pushed_at": "2026-12-14T23:01:57Z",
+  "default_branch": "master",
+  "commit_checked": "d3a1b714776335f7157ff11dd83df7a087acd6ef",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-15T05:08:46.748Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence",
+    "possible duplicate of games/openttd, candidates/OpenTTD/OpenTTD: decide which one to keep before building"
+  ],
+  "duplicate_of": [
+    "games/openttd",
+    "candidates/OpenTTD/OpenTTD"
+  ]
+}

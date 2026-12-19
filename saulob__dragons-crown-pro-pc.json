@@ -1,0 +1,39 @@
+{
+  "repo": "saulob/dragons-crown-pro-pc",
+  "url": "https://github.com/saulob/dragons-crown-pro-pc",
+  "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+  "stars": 693,
+  "pushed_at": "2026-12-17T16:40:47Z",
+  "default_branch": "main",
+  "commit_checked": "f0fd8818e585844a734063ed9549cf2462aa56b6",
+  "license": {
+    "spdx": "GPL-2.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-17T20:34:22.686Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

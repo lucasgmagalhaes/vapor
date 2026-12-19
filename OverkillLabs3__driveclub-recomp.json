@@ -1,0 +1,43 @@
+{
+  "repo": "OverkillLabs3/driveclub-recomp",
+  "url": "https://github.com/OverkillLabs3/driveclub-recomp",
+  "description": "DriveClub (PS4, version 1.28) running natively on Windows",
+  "stars": 1219,
+  "pushed_at": "2026-12-19T13:58:53Z",
+  "default_branch": "main",
+  "commit_checked": "64fe6920c99ed3149b1c8b610431b77fab6aada5",
+  "license": {
+    "spdx": "GPL-2.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "gpu/third_party/half/web/Doxyfile",
+      "gpu/third_party/half/web/half.hpp",
+      "gpu/third_party/half/web/layout.xml"
+    ],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-19T14:11:17.217Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

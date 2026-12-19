@@ -1,0 +1,39 @@
+{
+  "repo": "saulob/catherine-full-body-pc",
+  "url": "https://github.com/saulob/catherine-full-body-pc",
+  "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
+  "stars": 40,
+  "pushed_at": "2026-12-10T02:59:33Z",
+  "default_branch": "main",
+  "commit_checked": "dc52da1e5f9d57fe93cf6702eb6a15fecafa82f3",
+  "license": {
+    "spdx": "GPL-2.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-10T19:42:48.398Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

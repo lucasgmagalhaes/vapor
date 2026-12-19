@@ -1,0 +1,43 @@
+{
+  "repo": "doyaGu/Ballanced",
+  "url": "https://github.com/doyaGu/Ballanced",
+  "description": "The reversed code of Ballance.",
+  "stars": 53,
+  "pushed_at": "2026-12-19T09:28:34Z",
+  "default_branch": "sdl",
+  "commit_checked": "abb8fe8137831c9ce1ddf036ccb6fbe20026db70",
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "web/README.md",
+      "web/index.html",
+      "web/player.js"
+    ],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-19T14:11:18.796Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

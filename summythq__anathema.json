@@ -1,0 +1,39 @@
+{
+  "repo": "summythq/anathema",
+  "url": "https://github.com/summythq/anathema",
+  "description": "Anathema boots Apple's native x86_64 macOS 27.2 kernel from our own UEFI loader. It doesn't use OpenCore or emulate ARM. It's the real kernel, running natively.",
+  "stars": 374,
+  "pushed_at": "2026-12-11T06:42:11Z",
+  "default_branch": "main",
+  "commit_checked": "de9179c64355ab7c82faee20277a1ba3f9523f78",
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-11T10:15:38.968Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

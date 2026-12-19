@@ -1,0 +1,39 @@
+{
+  "repo": "WitherBlitz/NSMB-Wii-Recompilation",
+  "url": "https://github.com/WitherBlitz/NSMB-Wii-Recompilation",
+  "description": "Recompilation of New Super Mario Bros Wii. Running on Android, Linux and Windows Natively. Languages suppoorted: English, Spanish, French, Italian. LAN and Tailscale Multiplayer Included.",
+  "stars": 254,
+  "pushed_at": "2026-11-29T04:16:14Z",
+  "default_branch": "main",
+  "commit_checked": "ed7b46f79232109fabde27aa90d8e84c06a8c1ee",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": true,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-11-29T22:40:41.089Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}
