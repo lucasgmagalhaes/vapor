@@ -1,0 +1,45 @@
+{
+  "repo": "petrishevgeorgii-debug/prototype-pc-slop",
+  "url": "https://github.com/petrishevgeorgii-debug/prototype-pc-slop",
+  "description": "PROJECT ZEUS: the native PC port of PROTOTYPE (and PROTOTYPE 2, experimental) from the PS4 PROTOTYPE BIOHAZARD BUNDLE. Keyboard and mouse, FSR 3.1/4, up to 4K and 240 FPS, DualSense haptics, Beta 2008 and Alpha mods. No game files included.",
+  "stars": 48,
+  "pushed_at": "2026-12-12T14:31:35Z",
+  "default_branch": "main",
+  "commit_checked": "bfac9baceeae82aabb3f91105350cb94852d7fe3",
+  "license": {
+    "spdx": "GPL-2.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "gpu/third_party/half/web/Doxyfile",
+      "gpu/third_party/half/web/Mainpage.md",
+      "gpu/third_party/half/web/News.md",
+      "gpu/third_party/half/web/half.hpp",
+      "gpu/third_party/half/web/layout.xml"
+    ],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-13T00:09:01.860Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

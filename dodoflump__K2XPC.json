@@ -1,0 +1,39 @@
+{
+  "repo": "dodoflump/K2XPC",
+  "url": "https://github.com/dodoflump/K2XPC",
+  "description": "Killzone 2 running natively on Windows, Linux and Steam Deck, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign and Skirmish, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+  "stars": 429,
+  "pushed_at": "2026-12-26T10:48:30Z",
+  "default_branch": "main",
+  "commit_checked": "7c32c5376831d160833b1b005ab257218aa9d77c",
+  "license": {
+    "spdx": null,
+    "file": null
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-26T14:54:34.848Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

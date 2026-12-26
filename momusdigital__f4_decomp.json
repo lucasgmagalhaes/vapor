@@ -1,0 +1,39 @@
+{
+  "repo": "momusdigital/f4_decomp",
+  "url": "https://github.com/momusdigital/f4_decomp",
+  "description": "Fallout 4 decompilation: source only, bring your own copy of the game",
+  "stars": 141,
+  "pushed_at": "2026-12-26T09:57:46Z",
+  "default_branch": "main",
+  "commit_checked": "5269ab42044e18910d267807a1901dac7073e8aa",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": true,
+    "byo": true,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-26T14:54:33.841Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

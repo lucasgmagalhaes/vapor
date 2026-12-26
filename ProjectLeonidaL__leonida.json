@@ -1,0 +1,39 @@
+{
+  "repo": "ProjectLeonidaL/leonida",
+  "url": "https://github.com/ProjectLeonidaL/leonida",
+  "description": "Continuation of Project Leonida, aiming to bring GTA VI from Xbox to PC through static recompilation.",
+  "stars": 659,
+  "pushed_at": "2026-12-01T22:19:42Z",
+  "default_branch": "main",
+  "commit_checked": "931d60c89fd3cf795c4aa7c47851830abfa2d175",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-01T22:39:18.987Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

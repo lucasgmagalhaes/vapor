@@ -1,0 +1,39 @@
+{
+  "repo": "mmzret/rmz3",
+  "url": "https://github.com/mmzret/rmz3",
+  "description": "WIP: Decompilation of Megaman Zero 3(Japan)",
+  "stars": 48,
+  "pushed_at": "2026-12-11T09:48:08Z",
+  "default_branch": "main",
+  "commit_checked": "5cbc07f9abd00164fbecfeab6d34401247c866d6",
+  "license": {
+    "spdx": null,
+    "file": null
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-11T10:15:40.527Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

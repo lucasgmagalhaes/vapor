@@ -1,0 +1,39 @@
+{
+  "repo": "Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
+  "url": "https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
+  "description": "Skill for creating a bytematching decompilation of a game with Claude",
+  "stars": 275,
+  "pushed_at": "2026-12-22T22:50:12Z",
+  "default_branch": "main",
+  "commit_checked": "129931528bdc8783da85331f2b89ffd5688f196e",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": true,
+    "byo": false,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-23T00:29:24.276Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}
