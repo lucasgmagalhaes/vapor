@@ -1,0 +1,50 @@
+{
+  "repo": "rimidalv333/longshot-oberon",
+  "url": "https://github.com/rimidalv333/longshot-oberon",
+  "description": "Port of Longshot targeting 0400486024*** rev 1.1.1 NS2 for Oberon APU optimised for RDNA2-class GPU (compute shaders) and a stable 60 (up to 120 with framegen) on PS5. Build on Linux/Windows/MacOS - No copyrighted files included",
+  "stars": 368,
+  "pushed_at": "2026-12-29T12:46:45Z",
+  "default_branch": "main",
+  "commit_checked": "3d88bcfe05332ee362321def2257ac316c93ea04",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "verified",
+    "platform": "steam",
+    "url": "https://store.steampowered.com/app/993090/Lossless_Scaling/",
+    "title": "Lossless Scaling"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": true,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-31T06:22:30.345Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [
+      "committed-binaries(4+)"
+    ],
+    "binaries": [
+      "build.cmd",
+      "gpu/build-shadertool.bat",
+      "third_party/a64-kit/lift/liba64emit.so",
+      "third_party/zbic/zbic.so"
+    ],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "external-only",
+  "reasons": [
+    "no wasm/emscripten signal found",
+    "native port / recompilation of a commercial game that needs the player's own copy: cannot run in Vapor (not wasm) and must not be hosted; at most a link-only entry in links/ pointing to the original source (see docs/PIPELINE.md)",
+    "supply-chain flags: committed-binaries(4+) (read those files before building)"
+  ],
+  "duplicate_of": []
+}

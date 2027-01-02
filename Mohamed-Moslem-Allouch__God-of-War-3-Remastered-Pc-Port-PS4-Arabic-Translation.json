@@ -1,0 +1,39 @@
+{
+  "repo": "Mohamed-Moslem-Allouch/God-of-War-3-Remastered-Pc-Port-PS4-Arabic-Translation",
+  "url": "https://github.com/Mohamed-Moslem-Allouch/God-of-War-3-Remastered-Pc-Port-PS4-Arabic-Translation",
+  "description": "Full Native Arabic Localization Mod for God of War III Remastered (PC Port & PS4 / shadPS4) — Shaped RTL Menus, UI & Subtitles | تعريب كامل للعبة God of War 3 Remastered للكمبيوتر و PS4",
+  "stars": 34,
+  "pushed_at": "2026-12-31T14:43:27Z",
+  "default_branch": "main",
+  "commit_checked": "e7060dff4b5a641eb1847dc1ed0c0c9163042510",
+  "license": {
+    "spdx": null,
+    "file": null
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-31T16:25:08.297Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

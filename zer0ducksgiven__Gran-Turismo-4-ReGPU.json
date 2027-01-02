@@ -1,0 +1,39 @@
+{
+  "repo": "zer0ducksgiven/Gran-Turismo-4-ReGPU",
+  "url": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU",
+  "description": "Native Windows port of Gran Turismo 4, built on the gt4-decomp decompilation. No game data included.",
+  "stars": 161,
+  "pushed_at": "2027-01-02T20:40:47Z",
+  "default_branch": "main",
+  "commit_checked": "7f5d4371362855846ba6d72b66eb73b9cd5cfd6c",
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": true,
+    "byo": true,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2027-01-02T20:45:11.338Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

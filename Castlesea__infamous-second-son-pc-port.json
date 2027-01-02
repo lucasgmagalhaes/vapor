@@ -1,0 +1,39 @@
+{
+  "repo": "Castlesea/infamous-second-son-pc-port",
+  "url": "https://github.com/Castlesea/infamous-second-son-pc-port",
+  "description": "Native Windows port of inFAMOUS Second Son (PS4): custom runtime + Vulkan renderer derived from shadPS4. Bring your own game.",
+  "stars": 201,
+  "pushed_at": "2026-12-06T17:36:43Z",
+  "default_branch": "main",
+  "commit_checked": "00eeaba9810741836df8713144a113b03c4200e6",
+  "license": {
+    "spdx": null,
+    "file": null
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-06T22:46:58.081Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

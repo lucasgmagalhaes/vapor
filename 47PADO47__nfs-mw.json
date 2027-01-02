@@ -1,0 +1,41 @@
+{
+  "repo": "47PADO47/nfs-mw",
+  "url": "https://github.com/47PADO47/nfs-mw",
+  "description": "🦀 Rust rewrite of Need for Speed: Most Wanted (2005) PC v1.3 / Black Edition with bevy engine",
+  "stars": 47,
+  "pushed_at": "2026-12-31T19:09:35Z",
+  "default_branch": "main",
+  "commit_checked": "63e27b3d8ce56fe6416208a47eba1ac4d5b7d052",
+  "license": {
+    "spdx": "Apache-2.0",
+    "file": null
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "vendor/wgpu-hal/src/gles/emscripten.rs"
+    ],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2027-01-01T01:24:06.966Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

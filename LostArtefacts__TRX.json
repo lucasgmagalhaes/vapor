@@ -1,0 +1,41 @@
+{
+  "repo": "LostArtefacts/TRX",
+  "url": "https://github.com/LostArtefacts/TRX",
+  "description": "Open source re-implementation of Tomb Raider I, Tomb Raider II and Tomb Raider III, along with additional enhancements and bugfixes",
+  "stars": 1071,
+  "pushed_at": "2027-01-02T20:20:48Z",
+  "default_branch": "develop",
+  "commit_checked": "220e9e3324c3dc17f9a1ea9598d2d6e1f4461c73",
+  "license": {
+    "spdx": "GPL-3.0",
+    "file": "COPYING.md"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "tools/shared/docker/game-webgl/meson_emscripten.txt"
+    ],
+    "openAssets": false,
+    "byo": false,
+    "freeware": true,
+    "consolePort": false
+  },
+  "crawled_at": "2027-01-02T20:45:09.637Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

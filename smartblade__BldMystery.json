@@ -1,0 +1,39 @@
+{
+  "repo": "smartblade/BldMystery",
+  "url": "https://github.com/smartblade/BldMystery",
+  "description": "Severance: Blade of Darkness source code recovery",
+  "stars": 61,
+  "pushed_at": "2026-12-26T18:20:48Z",
+  "default_branch": "master",
+  "commit_checked": "1ff4e4d3c2f3b7d4a1a3cb5467b7d1834761c119",
+  "license": {
+    "spdx": null,
+    "file": null
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": false,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2026-12-26T20:08:17.773Z",
+  "project_kind": "decompilation",
+  "decomp": true,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

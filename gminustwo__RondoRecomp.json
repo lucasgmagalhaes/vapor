@@ -1,0 +1,39 @@
+{
+  "repo": "gminustwo/RondoRecomp",
+  "url": "https://github.com/gminustwo/RondoRecomp",
+  "description": "A PC port of Castlevania: Rondo of Blood (PC Engine CD) for Windows, Linux, Steam Deck and macOS, built on a decompilation of the game. Bring your own disc.",
+  "stars": 114,
+  "pushed_at": "2026-12-29T08:09:31Z",
+  "default_branch": "master",
+  "commit_checked": "9fa8397067612bbc0dc9185402e18f9bfea29efe",
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": false,
+    "wasm_paths": [],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": true
+  },
+  "crawled_at": "2026-12-29T12:33:48.253Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}

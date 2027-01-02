@@ -1,0 +1,45 @@
+{
+  "repo": "starling-client/starling",
+  "url": "https://github.com/starling-client/starling",
+  "description": "Minecraft: Java Edition 26.3 running natively on Android. Built on Sunrise (Rust, Vulkan), with touch controls, shader packs and .smod mods.",
+  "stars": 2030,
+  "pushed_at": "2027-01-02T18:35:21Z",
+  "default_branch": "starling",
+  "commit_checked": "7df3fd13969c6bd5241d0bc14e73acbe5e1d442f",
+  "license": {
+    "spdx": "NOASSERTION",
+    "file": "LICENSE"
+  },
+  "distribution": {
+    "status": "unverified",
+    "reason": "repository has no supported store link or reviewed publisher release evidence"
+  },
+  "signals": {
+    "wasm": true,
+    "wasm_paths": [
+      "crates/sunrise-perf/web/sunrise_perf.js",
+      "docs/media/brand/web/apple-touch-icon.png",
+      "docs/media/brand/web/favicon-32.png",
+      "docs/media/brand/web/favicon.svg",
+      "third_party/libmimalloc-sys/c_src/mimalloc/v3/src/prim/emscripten/prim.c"
+    ],
+    "openAssets": false,
+    "byo": true,
+    "freeware": false,
+    "consolePort": false
+  },
+  "crawled_at": "2027-01-02T20:45:13.221Z",
+  "project_kind": "native-port",
+  "decomp": false,
+  "security": {
+    "flags": [],
+    "binaries": [],
+    "submodule_hosts": [],
+    "risky": []
+  },
+  "status": "distribution-unverified",
+  "reasons": [
+    "repository has no supported store link or reviewed publisher release evidence"
+  ],
+  "duplicate_of": []
+}
